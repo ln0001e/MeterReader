@@ -1,0 +1,6 @@
+# YOLO Dataset Configuration for Industrial Meter Detection
+train: C:/Users/26981/meter_reader_project/datasets/yolo_meter_det/train/images
+val: C:/Users/26981/meter_reader_project/datasets/yolo_meter_det/val/images
+
+nc: 1
+names: ['meter']
